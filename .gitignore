@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# generated artifacts
+artifacts/
+data/
+results/
+
+# os
+.DS_Store
